@@ -6,3 +6,6 @@
 ### [4. 캄포넌트](https://github.com/OneWeekBook/OneWeekBook_FE/wiki/4.-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
 ### [5. 페이지별 로직](https://github.com/OneWeekBook/OneWeekBook_FE/wiki/5.-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EB%A1%9C%EC%A7%81)
 ### [6. 커스텀 훅](https://github.com/OneWeekBook/OneWeekBook_FE/wiki/6.-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%9B%85)
+### [7. Version 2.0](https://github.com/OneWeekBook/OneWeekBook_FE/wiki/7.-Version-2.0)
+### [8. 페이지 디자인](https://github.com/OneWeekBook/OneWeekBook_FE/wiki/8.-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%94%94%EC%9E%90%EC%9D%B8)
+### [9. 리팩토링](https://github.com/OneWeekBook/OneWeekBook_FE/wiki/9.-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
